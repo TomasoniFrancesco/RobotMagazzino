@@ -1,0 +1,16 @@
+// mappa: base.mappa
+// P1 (10) + P2 (20) superano la portata di 25
+missione PortataSuperata {
+  ruota destra;
+  avanza 2;
+  ruota sinistra;
+  avanza 2;
+  raccogli P1;
+  ruota destra;
+  avanza 3;
+  ruota sinistra;
+  avanza 4;
+  ruota sinistra;
+  avanza 3;
+  raccogli P2;
+}

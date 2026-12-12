@@ -1,0 +1,11 @@
+// Navetta: stessi spazi di pesi_A ma pesi diversi, servono due viaggi
+magazzino "Navetta B" griglia 10 x 3;
+
+muro (0,0) -> (9,0);
+muro (0,2) -> (9,2);
+robot R1 in (0,1) verso est batteria 40 portata 15;
+ricarica (0,1);
+consegna D1 in (9,1);
+pacco P1 in (3,1) peso 9 destinazione D1;
+pacco P2 in (6,1) peso 10 destinazione D1;
+pacco P3 in (7,1) peso 4 destinazione D1;

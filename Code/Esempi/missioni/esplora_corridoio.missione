@@ -1,0 +1,14 @@
+// mappa: corridoio_A.mappa
+// mappa: corridoio_B.mappa
+// Lo STESSO programma funziona su corridoi diversi: non conosce
+// ne' la lunghezza del corridoio ne' la posizione del pacco
+missione EsploraCorridoio {
+  mentre non su pacco {
+    avanza;
+  }
+  raccogli;
+  mentre libero e non su consegna {
+    avanza;
+  }
+  deposita;
+}

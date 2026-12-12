@@ -1,0 +1,9 @@
+// mappa: base.mappa
+// P9 non esiste in base.mappa
+missione PaccoSconosciuto {
+  ruota destra;
+  avanza 2;
+  ruota sinistra;
+  avanza 2;
+  raccogli P9;
+}

@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// La condizione non dipende dai sensori (warning)
+missione CondizioneCostante {
+  se 3 + 2 > 4 {
+    avanza 1;
+  }
+}

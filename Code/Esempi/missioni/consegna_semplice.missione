@@ -1,0 +1,10 @@
+// mappa: semplice.mappa
+// Sequenza fissa di istruzioni: raggiunge il pacco, lo raccoglie e lo consegna
+missione ConsegnaSemplice {
+  avanza 3;
+  raccogli P1;
+  avanza 4;
+  ruota destra;
+  avanza 4;
+  deposita P1;
+}

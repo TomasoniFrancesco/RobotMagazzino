@@ -1,0 +1,5 @@
+// mappa: base.mappa
+// La stazione e' in (0,7), il robot in (0,0)
+missione RicaricaNonDisponibile {
+  ricarica;
+}

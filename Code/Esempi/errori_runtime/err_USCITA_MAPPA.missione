@@ -1,0 +1,6 @@
+// mappa: base.mappa
+// Il robot parte in (0,0): verso nord esce dalla griglia
+missione UscitaMappa {
+  ruota sinistra;
+  avanza 1;
+}

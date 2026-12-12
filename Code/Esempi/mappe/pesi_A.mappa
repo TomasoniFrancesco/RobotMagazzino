@@ -1,0 +1,10 @@
+// Navetta: pacchi leggeri, basta un viaggio
+magazzino "Navetta A" griglia 10 x 3;
+
+muro (0,0) -> (9,0);
+muro (0,2) -> (9,2);
+robot R1 in (0,1) verso est batteria 40 portata 15;
+ricarica (0,1);
+consegna D1 in (9,1);
+pacco P1 in (3,1) peso 5 destinazione D1;
+pacco P2 in (6,1) peso 6 destinazione D1;

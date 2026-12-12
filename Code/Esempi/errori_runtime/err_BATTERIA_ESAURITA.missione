@@ -1,0 +1,10 @@
+// mappa: base.mappa
+// Ogni giro consuma 6 di batteria su 40: al settimo giro l'energia finisce
+missione BatteriaEsaurita {
+  ripeti 10 {
+    avanza 3;
+    ripeti 2 { ruota destra; }
+    avanza 3;
+    ripeti 2 { ruota destra; }
+  }
+}

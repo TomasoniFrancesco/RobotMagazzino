@@ -1,0 +1,4 @@
+// Griglia larga una sola cella e alta 50
+magazzino "Dimensioni" griglia 1 x 50;
+
+robot R1 in (0,0) verso sud batteria 40 portata 25;

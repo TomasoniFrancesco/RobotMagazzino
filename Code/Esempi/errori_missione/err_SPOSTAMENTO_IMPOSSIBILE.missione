@@ -1,0 +1,6 @@
+// mappa: base.mappa
+// base.mappa e' 10 x 8: avanzare di 15 celle porta di sicuro fuori
+missione SpostamentoImpossibile {
+  ruota destra;
+  avanza 15;
+}

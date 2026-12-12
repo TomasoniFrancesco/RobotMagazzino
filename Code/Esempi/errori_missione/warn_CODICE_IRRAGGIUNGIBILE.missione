@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// Le istruzioni dopo 'ferma' non vengono mai eseguite (warning)
+missione CodiceIrraggiungibile {
+  avanza 1;
+  ferma;
+  avanza 2;
+}

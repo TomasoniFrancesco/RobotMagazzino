@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// Nessun errore, ma la missione finisce senza consegnare i pacchi
+missione ConsegneIncomplete {
+  avanza 2;
+  ruota destra;
+  avanza 1;
+}

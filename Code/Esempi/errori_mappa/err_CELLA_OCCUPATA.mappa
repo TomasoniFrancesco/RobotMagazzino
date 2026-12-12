@@ -1,0 +1,8 @@
+// Il pacco e' sopra un ostacolo
+magazzino "Cella occupata" griglia 8 x 5;
+
+robot R1 in (0,0) verso est batteria 40 portata 25;
+ricarica (0,4);
+consegna D1 in (7,4);
+ostacolo (3,0) (3,1);
+pacco P1 in (3,1) peso 8 destinazione D1;

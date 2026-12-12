@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// Ruotare non consuma batteria: il ciclo non termina mai
+missione CicloInfinito {
+  mentre batteria > 0 {
+    ruota destra;
+  }
+}

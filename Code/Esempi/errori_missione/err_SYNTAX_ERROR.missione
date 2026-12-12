@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// Manca il ';' dopo 'avanza 2'
+missione ErroreSintattico {
+  avanza 2
+  ruota destra;
+  avanza 1;
+}

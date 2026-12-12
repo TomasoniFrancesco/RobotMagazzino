@@ -1,0 +1,6 @@
+// Mappa valida, ma senza stazioni di ricarica
+magazzino "Senza ricarica" griglia 8 x 5;
+
+robot R1 in (0,0) verso est batteria 40 portata 25;
+consegna D1 in (7,4);
+pacco P1 in (3,0) peso 8 destinazione D1;

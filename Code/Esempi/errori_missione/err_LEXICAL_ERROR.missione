@@ -1,0 +1,7 @@
+// mappa: base.mappa
+// Il carattere '$' non appartiene al linguaggio
+missione ErroreLessicale {
+  avanza 2;
+  ruota destra $;
+  avanza 1;
+}

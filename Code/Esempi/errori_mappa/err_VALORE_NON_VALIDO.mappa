@@ -1,0 +1,7 @@
+// Un pacco di peso zero non ha senso
+magazzino "Peso nullo" griglia 8 x 5;
+
+robot R1 in (0,0) verso est batteria 40 portata 25;
+ricarica (0,4);
+consegna D1 in (7,4);
+pacco P1 in (3,0) peso 0 destinazione D1;

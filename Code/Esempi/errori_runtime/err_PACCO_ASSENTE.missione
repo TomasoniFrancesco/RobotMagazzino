@@ -1,0 +1,6 @@
+// mappa: base.mappa
+// In (1,0) non c'e' nessun pacco
+missione PaccoAssente {
+  avanza 1;
+  raccogli;
+}

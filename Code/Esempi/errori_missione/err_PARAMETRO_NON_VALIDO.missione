@@ -1,0 +1,6 @@
+// mappa: base.mappa
+// 'avanza 0' non ha senso
+missione ParametroNonValido {
+  avanza 0;
+  ruota destra;
+}

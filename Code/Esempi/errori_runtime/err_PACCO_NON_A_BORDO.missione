@@ -1,0 +1,6 @@
+// mappa: base.mappa
+// Il robot non ha ancora raccolto P1
+missione PaccoNonABordo {
+  avanza 1;
+  deposita P1;
+}

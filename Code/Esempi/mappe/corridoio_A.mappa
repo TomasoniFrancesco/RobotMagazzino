@@ -1,0 +1,9 @@
+// Corridoio lungo: il pacco e' a meta', la consegna in fondo
+magazzino "Corridoio A" griglia 12 x 3;
+
+muro (0,0) -> (11,0);
+muro (0,2) -> (11,2);
+robot R1 in (0,1) verso est batteria 40 portata 15;
+ricarica (0,1);
+pacco P1 in (5,1) peso 7 destinazione D1;
+consegna D1 in (11,1);

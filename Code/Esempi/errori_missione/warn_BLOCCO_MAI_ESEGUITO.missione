@@ -1,0 +1,8 @@
+// mappa: base.mappa
+// 'ripeti 0' rende il blocco inutile (warning: la missione si compila)
+missione BloccoMaiEseguito {
+  ripeti 0 {
+    avanza 1;
+  }
+  avanza 2;
+}

@@ -1,0 +1,11 @@
+// mappa: semplice.mappa
+// P1 e' gia' stato consegnato: non si puo' raccogliere di nuovo
+missione GiaConsegnato {
+  avanza 3;
+  raccogli P1;
+  avanza 4;
+  ruota destra;
+  avanza 4;
+  deposita P1;
+  raccogli P1;
+}

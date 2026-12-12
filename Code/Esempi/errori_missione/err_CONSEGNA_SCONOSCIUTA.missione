@@ -1,0 +1,8 @@
+// mappa: base.mappa
+// La condizione nomina D7, che non esiste in base.mappa
+missione ConsegnaSconosciuta {
+  avanza 3;
+  se su consegna D7 {
+    deposita;
+  }
+}

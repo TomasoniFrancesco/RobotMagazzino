@@ -1,0 +1,25 @@
+// Magazzino di riferimento usato dalla maggior parte degli esempi
+//
+//      0 1 2 3 4 5 6 7 8 9
+//   0  > . . . # . . . . D      D = D2
+//   1  . . . . # . . . . .
+//   2  . . p . # . p . . .      p = P1 (2,2), P2 (6,2)
+//   3  . . . . # . . . . .
+//   4  . . . . # . . . . .
+//   5  . . . . . . . # # .
+//   6  . . . . . . . . . .
+//   7  + . . . . . . . . D      + ricarica, D = D1
+
+magazzino "Deposito Bergamo" griglia 10 x 8;
+
+robot R1 in (0,0) verso est batteria 40 portata 25;
+
+muro (4,0) -> (4,4);
+ostacolo (7,5) (8,5);
+ricarica (0,7);
+
+consegna D1 in (9,7);
+consegna D2 in (9,0);
+
+pacco P1 in (2,2) peso 10 destinazione D1;
+pacco P2 in (6,2) peso 20 destinazione D2;

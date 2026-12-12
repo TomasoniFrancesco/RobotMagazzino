@@ -1,0 +1,11 @@
+// Stesso schema di corridoio_A ma con misure e posizioni diverse:
+// il programma non le conosce a priori
+magazzino "Corridoio B" griglia 10 x 3;
+
+muro (0,0) -> (9,0);
+muro (0,2) -> (9,2);
+ostacolo (8,1);
+robot R1 in (0,1) verso est batteria 40 portata 15;
+ricarica (0,1);
+pacco P1 in (2,1) peso 12 destinazione D1;
+consegna D1 in (7,1);

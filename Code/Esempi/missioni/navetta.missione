@@ -1,0 +1,20 @@
+// mappa: pesi_A.mappa
+// mappa: pesi_B.mappa
+// Il peso dei pacchi non e' noto a priori: la navetta prende solo cio'
+// che riesce a portare e fa tanti viaggi quanti servono
+missione Navetta {
+  mentre rimasti > 0 {
+    // andata: raccoglie lungo il corridoio
+    mentre libero {
+      se su pacco e carico + peso <= portata { raccogli; }
+      avanza;
+    }
+    se trasporta { deposita; }
+
+    // ritorno alla base
+    ripeti 2 { ruota destra; }
+    mentre libero { avanza; }
+    ripeti 2 { ruota destra; }
+    se su ricarica { ricarica; }
+  }
+}

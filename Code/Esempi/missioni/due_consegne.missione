@@ -1,0 +1,39 @@
+// mappa: base.mappa
+// Due consegne con aggiramento del muro e sosta alla stazione di ricarica
+missione DueConsegne {
+  // --- P1 verso D1
+  ruota destra;
+  avanza 2;
+  ruota sinistra;
+  avanza 2;
+  raccogli P1;
+  ruota destra;
+  avanza 5;
+  ruota sinistra;
+  avanza 7;
+  deposita P1;
+
+  // --- torna alla ricarica se serve
+  se batteria < 20 {
+    ripeti 2 { ruota sinistra; }
+    avanza 9;
+    ricarica;
+  }
+
+  // --- P2 verso D2, passando sotto il muro
+  ruota destra;
+  avanza 2;
+  ruota destra;
+  avanza 6;
+  ruota sinistra;
+  avanza 3;
+  se su pacco P2 e carico + peso P2 <= portata {
+    raccogli P2;
+  }
+  avanza 2;
+  ruota destra;
+  avanza 3;
+  se su consegna D2 {
+    deposita P2;
+  }
+}

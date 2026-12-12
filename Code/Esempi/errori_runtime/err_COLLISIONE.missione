@@ -1,0 +1,5 @@
+// mappa: base.mappa
+// Il muro di base.mappa e' in colonna 4: il quarto passo lo urta
+missione Collisione {
+  avanza 4;
+}

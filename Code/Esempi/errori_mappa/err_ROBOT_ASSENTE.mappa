@@ -1,0 +1,6 @@
+// Nessun robot nel magazzino
+magazzino "Senza robot" griglia 8 x 5;
+
+ricarica (0,4);
+consegna D1 in (7,4);
+pacco P1 in (3,0) peso 8 destinazione D1;
